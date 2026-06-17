@@ -21,7 +21,7 @@ export function useDarkMode() {
     }
   }, [isDark]);
 
-  const toggle = () => setIsDark(!isDark);
+  const toggle = () => setIsDark((prev) => !prev);
 
   return { isDark, toggle };
 }

@@ -86,7 +86,7 @@ export default function Hero() {
           <a href={portfolioData.linkedin} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-primary transition-colors">
             <Linkedin size={24} />
           </a>
-          <a href="../public/resume.pdf" download className="text-slate-400 hover:text-primary transition-colors flex items-center gap-1 text-sm font-medium">
+          <a href="/Resume.pdf" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-primary transition-colors flex items-center gap-1 text-sm font-medium">
             <FileText size={20} /> Resume
           </a>
         </motion.div>

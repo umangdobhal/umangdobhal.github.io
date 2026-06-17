@@ -20,9 +20,11 @@ export default function Navbar() {
   const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
-    const handleScroll = () => {
+    let ticking = false;
+
+    const update = () => {
       setIsScrolled(window.scrollY > 20);
-      
+
       // Update active section
       const sections = navLinks.map(link => link.href.substring(1));
       for (const section of sections.reverse()) {
@@ -32,9 +34,17 @@ export default function Navbar() {
           break;
         }
       }
+      ticking = false;
     };
 
-    window.addEventListener('scroll', handleScroll);
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(update);
+        ticking = true;
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

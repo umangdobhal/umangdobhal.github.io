@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import Section from './Section';
 import { portfolioData } from '@/data/portfolio';
-import { ExternalLink, Github, ChevronDown, ChevronUp, Trophy } from 'lucide-react';
+import { Github, ChevronDown, ChevronUp, Trophy } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export default function Projects() {

@@ -57,7 +57,7 @@ export const portfolioData = {
       fullDesc: "Designed and implemented an end-to-end IoT-based water monitoring system on a Jetson Nano, integrating pH and TDS sensors with ADC calibration, noise normalization, and real-time multi-sensor synchronization. Developed a reconstructive anomaly detection model using Reservoir Computing, enabling early detection of contamination events with automated pump-based drainage and remote alert notifications.",
       tech: ["Jetson Nano", "Python", "Reservoir Computing", "IoT", "Edge AI"],
       results: "Achieved 96.33% F1-score in anomaly detection.",
-      link: "xhttps://github.com/umangdobhal/smart-water-detection"
+      link: "https://github.com/umangdobhal/smart-water-detection"
     },
     {
       title: "Kyushu River Discharge Forecasting with Spatiotemporal GNN",

@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import Section from './Section';
 import { portfolioData } from '@/data/portfolio';
-import { Mail, Linkedin, Github, ExternalLink, Send } from 'lucide-react';
+import { Mail, Linkedin, Github } from 'lucide-react';
 
 export default function Contact() {
   return (

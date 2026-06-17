@@ -19,7 +19,7 @@ export default function Footer() {
         <div className="flex items-center gap-6">
           <a href={portfolioData.github} target="_blank" rel="noreferrer" className="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors">GitHub</a>
           <a href={portfolioData.linkedin} target="_blank" rel="noreferrer" className="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors">LinkedIn</a>
-          <a href="#" className="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors">Resume</a>
+          <a href="/Resume.pdf" target="_blank" rel="noreferrer" className="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors">Resume</a>
         </div>
       </div>
     </footer>
