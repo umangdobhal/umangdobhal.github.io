@@ -41,10 +41,10 @@ export default function About() {
                   <p className="text-slate-600 dark:text-slate-400 mb-1">{edu.institution}, {edu.location}</p>
                   {edu.gpa && <p className="text-sm font-medium text-slate-500">GPA: {edu.gpa}</p>}
                   {edu.percentage && <p className="text-sm font-medium text-slate-500">Percentage: {edu.percentage}</p>}
-                  {edu.focus && (
+                  {edu.thesis && (
                     <p className="text-sm text-slate-500 mt-2 italic flex items-start gap-2">
                       <BookOpen size={14} className="mt-1 shrink-0" />
-                      Focus: {edu.focus}
+                      Thesis: {edu.thesis}
                     </p>
                   )}
                 </motion.div>

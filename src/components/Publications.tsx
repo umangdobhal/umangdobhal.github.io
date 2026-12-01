@@ -12,7 +12,7 @@ export default function Publications() {
     <Section 
       id="publications" 
       title="Research & Publications" 
-      subtitle="Publications at ACM UbiComp (HASCA 2024 & 2025), UCAmI 2025, and more — focusing on synthetic data, time-series modeling, and healthcare AI."
+      subtitle="Publications at ACM UbiComp (HASCA 2024–2026), UCAmI 2025, ABC 2026, and more — focusing on synthetic data, time-series modeling, and healthcare AI."
     >
       <div className="grid gap-6">
         {portfolioData.publications.map((pub, i) => {

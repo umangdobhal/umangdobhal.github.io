@@ -1,23 +1,32 @@
 export const portfolioData = {
   name: "Umang Dobhal",
-  title: "Master's Student | Data Science | Human Activity Recognition",
+  title: "Support Researcher | Machine Learning | Human Activity Recognition",
   location: "Fukuoka, Japan",
   email: "dobhalumang@gmail.com",
   linkedin: "https://www.linkedin.com/in/umangdobhal/",
   github: "https://github.com/umangdobhal",
   tagline: "Building intelligent systems using data, machine learning, and real-world sensor insights.",
-  about: "Master’s student in Human Intelligence Systems at Kyushu Institute of Technology, specializing in synthetic data generation, time-series machine learning, and human activity recognition. My work focuses on building robust AI systems for real-world sensor data, with applications in healthcare and wearable computing. I have published research at ACM UbiComp (HASCA 2024 & 2025) and UCAmI 2025, and have hands-on experience developing end-to-end ML pipelines from data preprocessing and modeling to evaluation on complex, noisy datasets.",
-  
+  about: "Support Researcher at Kyushu Institute of Technology, with a Master of Engineering in Human Intelligence Systems. I specialize in synthetic data generation, time-series learning, and multimodal sensing for human-centered AI, with applications in healthcare, elderly care, and wearable computing. I have published peer-reviewed research at ACM UbiComp/ISWC (HASCA 2024–2026), UCAmI 2025, and Activity and Behavior Computing 2026, and my team won 1st place in the 3rd WEAR Dataset Challenge at UbiComp/ISWC 2026. I enjoy building end-to-end ML pipelines, from data collection and preprocessing to modeling and evaluation, on complex, real-world data.",
+
   experience: [
     {
-      role: "Research Intern",
+      role: "Support Researcher",
       organization: "Kyushu Institute of Technology",
-      location: "Fukuoka, Japan",
+      location: "Kitakyushu, Japan",
+      duration: "10/2026 - Present",
+      points: [
+        "Develop facial and vocal expression analysis for an adaptive conversational-AI prototype in a university startup project, contributing to a smartphone-ready system that generates evidence-linked reports.",
+        "Contribute to a publicly funded care-research project, supporting multimodal sensor and care-record data collection and analysis at elderly-care and home-nursing sites."
+      ]
+    },
+    {
+      role: "Research Intern",
+      organization: "SozoLab, Kyushu Institute of Technology",
+      location: "Kitakyushu, Japan",
       duration: "02/2024 - 04/2024",
       points: [
-        "Developed an LLM-based synthetic data generation pipeline to address class imbalance in nurse activity recognition, improving classification performance on rare medical activities.",
-        "Designed a novel methodology for generating realistic skeleton sequences, leading to improved recognition accuracy in complex procedures such as Endotracheal Suctioning.",
-        "Built end-to-end ML pipelines including preprocessing, training, and evaluation using Python and deep learning frameworks on real-world sensor datasets."
+        "Developed an LLM-based pipeline to generate synthetic skeleton data for nurse activity recognition, improving classification performance on imbalanced medical datasets.",
+        "Designed and evaluated a novel synthetic data generation methodology; extracted keypoint features via YOLOv7 and validated synthetic quality using the Kolmogorov–Smirnov test."
       ]
     },
     {
@@ -34,17 +43,17 @@ export const portfolioData = {
   
   education: [
     {
-      degree: "Master of Science in Human Intelligence Systems",
+      degree: "Master of Engineering in Human Intelligence Systems",
       institution: "Kyushu Institute of Technology",
-      location: "Fukuoka, Japan",
-      duration: "Oct 2024 – Present",
-      gpa: "3.739 / 4.00",
-      focus: "Diffusion models, synthetic data generation, and sensor-based activity recognition."
+      location: "Kitakyushu, Japan",
+      duration: "Oct 2024 – Sept 2026",
+      gpa: "3.806 / 4.00",
+      thesis: "Synthetic Data Generation for Human Activity Recognition: From Large Language Models to Temporal Diffusion Models"
     },
     {
-      degree: "Bachelor of Technology in Computer Science Engineering",
+      degree: "Bachelor of Technology in Computer Science and Engineering",
       institution: "Dronacharya College of Engineering",
-      location: "India",
+      location: "Gurugram, India",
       duration: "Aug 2020 – Jun 2024",
       percentage: "75%"
     }
@@ -66,10 +75,36 @@ export const portfolioData = {
       tech: ["PyTorch", "Graph Neural Networks", "GRU", "GCN", "Streamlit"],
       results: "Achieved 25% lower MAE than persistence and climatology baselines.",
       link: "https://github.com/umangdobhal/kyushu-river-stgnn"
+    },
+    {
+      title: "GazeLab: Gaze-Interaction Reaction Game for Apple Vision Pro",
+      shortDesc: "visionOS look-and-pinch reaction game that doubles as a behavioral data collection tool for HCI research.",
+      fullDesc: "Built a spatial computing reaction game for Apple Vision Pro where targets spawn at random 3D positions (0.7–1.5 m depth) and are acquired by looking and pinching. Each trial logs head-relative 3D target position, head yaw/pitch, and reaction time, with CSV export for analysis. Sessions end with a 6×6 spatial heatmap of hit rate and mean reaction time, supporting research on visual eccentricity effects, Fitts' Law in gaze-based XR, and fatigue/learning curves.",
+      tech: ["Swift", "SwiftUI", "RealityKit", "visionOS"],
+      results: "Per-trial logging of 3D position, head pose, and reaction time with CSV export and spatial heatmap analytics.",
+      link: "https://github.com/umangdobhal/GazeLab"
     }
   ],
   
   publications: [
+    {
+      title: "Frozen Foundation Model with Hierarchical Routing for User-Independent Transportation Mode Recognition",
+      conference: "UbiComp/ISWC 2026",
+      fullConference: "ACM UbiComp/ISWC 2026 (HASCA Workshop – SHL Recognition Challenge)",
+      abstract: "Proposed a hierarchical Foot/Vehicle/Rail classification pipeline built on a frozen Mantis time-series foundation model, combining calibrated soft routing, hand-crafted spectral features, and a lightweight 1D-CNN ensemble for user-independent transportation mode recognition.",
+      contribution: "Improved validation macro-F1 from 0.701 to 0.774 over the flat baseline, with the largest gains on Bus, Run, and Car, and showed the frozen representation is largely user-invariant.",
+      highlight: "Foundation Models for Transportation Mode Recognition",
+      link: "DOI not issued yet"
+    },
+    {
+      title: "Know Your Subject: Per-Subject Adaptation and Transductive Structural Priors for Multimodal Activity Recognition",
+      conference: "UbiComp/ISWC 2026",
+      fullConference: "ACM UbiComp/ISWC 2026 (HASCA Workshop – 3rd WEAR Dataset Challenge)",
+      abstract: "Combined gravity-canonicalized inertial preprocessing, a LightGBM null→active cascade, and a shallow multimodal network with a transductive per-subject block (AdaBN, cross-limb kNN smoothing, and Sinkhorn optimal-transport label correction) for cross-subject activity recognition.",
+      contribution: "Reached a public macro-F1 of 0.85886, with ablations showing which adaptation strategies generalize to unseen subjects.",
+      highlight: "1st Place in 3rd WEAR Challenge",
+      link: "DOI not issued yet"
+    },
     {
       title: "Lunar Temperature Reconstruction During Sensor Downtime Using ChaSTE Time-Series",
       conference: "SMOPS 2026",

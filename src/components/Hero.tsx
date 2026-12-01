@@ -89,6 +89,9 @@ export default function Hero() {
           <a href="/Resume.pdf" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-primary transition-colors flex items-center gap-1 text-sm font-medium">
             <FileText size={20} /> Resume
           </a>
+          <a href="/CV.pdf" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-primary transition-colors flex items-center gap-1 text-sm font-medium">
+            <FileText size={20} /> CV
+          </a>
         </motion.div>
       </div>
       
