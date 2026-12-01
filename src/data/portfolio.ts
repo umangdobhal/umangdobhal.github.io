@@ -2,7 +2,7 @@ export const portfolioData = {
   name: "Umang Dobhal",
   title: "Support Researcher | Machine Learning | Human Activity Recognition",
   location: "Fukuoka, Japan",
-  email: "dobhalumang@gmail.com",
+  email: "umangdobhal03@gmail.com",
   linkedin: "https://www.linkedin.com/in/umangdobhal/",
   github: "https://github.com/umangdobhal",
   tagline: "Building intelligent systems using data, machine learning, and real-world sensor insights.",
