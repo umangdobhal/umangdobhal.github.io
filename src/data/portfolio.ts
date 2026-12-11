@@ -152,7 +152,7 @@ export const portfolioData = {
       approach: "I built the main Swift application, used both to collect data and to run the final models. Its guided collection mode records 27 joints per hand plus head pose at 30 fps into auto-labelled 3-second windows (warm-up pass, Keep/Redo per sign, one crash-safe CSV per subject). I then integrated my teammates' CNN and LightGBM models via Core ML, with Swift preprocessing matching their Python pipelines, running both side by side on a rolling 90-frame window with confidence gating and speech output.",
       result: "6 classes (Hello, Thank You, Yes, No, Help, Rest) recognized live and offline on Vision Pro; LightGBM reaches 80.8% accuracy / 0.806 macro-F1 (leave-one-subject-out), with bit-exact Core ML parity.",
       tech: ["Swift", "SwiftUI", "visionOS", "ARKit Hand Tracking", "Core ML", "coremltools", "LightGBM", "Temporal CNN"],
-      note: "Team project: the CNN and LightGBM models were provided by teammates (Aoi and Kuwano); I built the app and integrated them.",
+      note: "Team project: the CNN and LightGBM models were provided by teammates; I built the app and integrated them.",
       media: { type: 'video', src: "/media/signlang-demo.mp4", poster: "/media/signlang-poster.webp", alt: "Screen recording from Apple Vision Pro: the Sign Language Recorder window shows CNN and LightGBM predictions such as Hello, Yes and No as the user signs" },
       links: {code: "https://github.com/umangdobhal/SignLangauageRecognition"}
     },
