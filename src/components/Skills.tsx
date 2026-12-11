@@ -2,12 +2,11 @@ import React from 'react';
 import { motion } from 'motion/react';
 import Section from './Section';
 import { portfolioData } from '@/data/portfolio';
-import { cn } from '@/lib/utils';
 
 export default function Skills() {
   return (
     <Section id="skills" title="Skills" darkBg subtitle="Technical competencies and tools I use to build intelligent systems.">
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {portfolioData.skills.map((skillGroup, i) => (
           <motion.div
             key={skillGroup.category}

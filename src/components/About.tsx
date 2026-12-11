@@ -2,8 +2,8 @@ import React from 'react';
 import { motion } from 'motion/react';
 import Section from './Section';
 import { portfolioData } from '@/data/portfolio';
-import { GraduationCap, BookOpen } from 'lucide-react';
-import profileImg from '../assets/profile.jpg';
+import { GraduationCap, BookOpen, Sparkles } from 'lucide-react';
+import profileImg from '../assets/profile.webp';
 
 export default function About() {
   return (
@@ -19,9 +19,23 @@ export default function About() {
             {portfolioData.about}
           </motion.p>
 
+          <div className="mb-10">
+            <h3 className="text-xl font-display font-bold flex items-center gap-2 mb-4">
+              <Sparkles className="text-primary" aria-hidden="true" /> Research Interests
+            </h3>
+            <ul className="grid sm:grid-cols-2 gap-3">
+              {portfolioData.researchInterests.map((interest) => (
+                <li key={interest} className="flex items-start gap-3 text-slate-600 dark:text-slate-300">
+                  <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2.5 shrink-0" aria-hidden="true" />
+                  <span className="leading-relaxed">{interest}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <div className="space-y-6">
             <h3 className="text-xl font-display font-bold flex items-center gap-2">
-              <GraduationCap className="text-primary" /> Education
+              <GraduationCap className="text-primary" aria-hidden="true" /> Education
             </h3>
             <div className="space-y-8">
               {portfolioData.education.map((edu, i) => (
@@ -40,7 +54,6 @@ export default function About() {
                   </div>
                   <p className="text-slate-600 dark:text-slate-400 mb-1">{edu.institution}, {edu.location}</p>
                   {edu.gpa && <p className="text-sm font-medium text-slate-500">GPA: {edu.gpa}</p>}
-                  {edu.percentage && <p className="text-sm font-medium text-slate-500">Percentage: {edu.percentage}</p>}
                   {edu.thesis && (
                     <p className="text-sm text-slate-500 mt-2 italic flex items-start gap-2">
                       <BookOpen size={14} className="mt-1 shrink-0" />
@@ -60,12 +73,14 @@ export default function About() {
           className="relative group"
         >
           <div className="absolute -inset-4 bg-gradient-to-tr from-primary to-secondary opacity-20 blur-2xl group-hover:opacity-30 transition-opacity" />
-          <div className="relative rounded-2xl overflow-hidden aspect-[4/5] border border-slate-800 shadow-2xl">
+          <div className="relative rounded-2xl overflow-hidden aspect-[4/5] border border-slate-200 dark:border-slate-800 shadow-2xl">
             <img
               src={profileImg}
               alt={portfolioData.name}
+              width={800}
+              height={932}
+              decoding="async"
               className="w-full h-full object-cover transition-all duration-500"
-              referrerPolicy="no-referrer"
             />
           </div>
         </motion.div>

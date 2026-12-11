@@ -2,12 +2,13 @@ import { useEffect, useState } from 'react';
 
 export function useDarkMode() {
   const [isDark, setIsDark] = useState(() => {
-    if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('theme');
-      if (saved) return saved === 'dark';
-      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    // Dark by default; only a visitor's explicit choice of light mode overrides it.
+    if (typeof window === 'undefined') return true;
+    try {
+      return localStorage.getItem('theme') !== 'light';
+    } catch {
+      return true;
     }
-    return true;
   });
 
   useEffect(() => {
