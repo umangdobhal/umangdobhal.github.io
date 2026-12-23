@@ -123,7 +123,7 @@ export const portfolioData = {
       tech: ["Python", "LightGBM", "PyTorch", "Reservoir Computing", "Optimal Transport", "VideoMAEv2"],
       media: { type: 'image', src: "/media/wear-pipeline.webp", alt: "Pipeline diagram: per-window core (gravity-canonicalization, LightGBM cascade and 3-head network, blended) followed by per-subject post-hoc steps (AdaBN, cross-limb kNN, Sinkhorn marginal, SeLa) reaching public macro-F1 0.85886", fit: 'contain' },
       note: "Team project with Tu Truong Huynh (equal contribution).",
-      links: {}
+      links: { paper: "https://doi.org/10.1145/3798063.3842615" }
     },
     {
       title: "Frozen Foundation Model for Transportation Mode Recognition (SHL Challenge)",
@@ -188,8 +188,7 @@ export const portfolioData = {
       abstract: "Combined gravity-canonicalized inertial preprocessing, a LightGBM null→active cascade, and a shallow multimodal network with a transductive per-subject block (AdaBN, cross-limb kNN smoothing, and Sinkhorn optimal-transport label correction) for cross-subject activity recognition.",
       contribution: "Reached a public macro-F1 of 0.85886, with ablations showing which adaptation strategies generalize to unseen subjects.",
       highlight: "1st Place in 3rd WEAR Challenge",
-      // TODO(Umang): add the DOI URL once issued, e.g. "https://doi.org/10.1145/..."
-      link: ""
+      link: "https://doi.org/10.1145/3798063.3842615"
     },
     {
       title: "Lunar Temperature Reconstruction During Sensor Downtime Using ChaSTE Time-Series",
